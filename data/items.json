@@ -1,0 +1,2144 @@
+{
+  "prism_dust": {
+    "name": "棱镜粉尘",
+    "rarity": "common",
+    "effects": {
+      "damage": 0.056,
+      "explode_on_hit": 1.0
+    },
+    "cooldowns": {
+      "explode_on_hit": 0.3
+    },
+    "retired": true,
+    "merged_into": "rust_nail"
+  },
+  "glass_spur": {
+    "name": "玻璃棘轮",
+    "rarity": "rare",
+    "effects": {
+      "damage": 0.05,
+      "move_speed": -0.035,
+      "kill_streak_heal": 1
+    },
+    "description": "伤害 +5%、移速 −3.5%；连续击杀 3 只后，下一次闪避回复 2 点生命（每房最多 2 次）。不再带击杀回血。"
+  },
+  "bore_slug": {
+    "name": "贯穿弹芯",
+    "rarity": "uncommon",
+    "effects": {
+      "pierce": 1
+    },
+    "retired": true,
+    "merged_into": "deep_drill"
+  },
+  "split_prism": {
+    "name": "分裂棱镜",
+    "rarity": "rare",
+    "effects": {
+      "split": 1
+    },
+    "description": "分裂 +1：副弹固定 35% 伤害，不会再次分裂、不触发回声/命中爆炸/击杀经济。"
+  },
+  "echo_shard": {
+    "name": "回响棱片",
+    "rarity": "rare",
+    "effects": {
+      "echo_pulse": 1
+    },
+    "cooldowns": {
+      "echo_pulse": 0.24
+    }
+  },
+  "hunter_compass": {
+    "name": "猎星罗盘",
+    "rarity": "epic",
+    "effects": {
+      "homing": 150
+    }
+  },
+  "refraction_core": {
+    "name": "折射晶核",
+    "rarity": "rare",
+    "effects": {
+      "ricochet": 1,
+      "bounce_decay": 1
+    },
+    "description": "弹跳 +1；每次弹跳后伤害衰减到前一跳的 65%，最多弹 2 次。"
+  },
+  "phase_coil": {
+    "name": "闪界线圈",
+    "rarity": "rare",
+    "effects": {
+      "phase_burst": 0.35
+    },
+    "cooldowns": {
+      "phase_burst": 0.3
+    },
+    "retired": true,
+    "merged_into": "phase_mesh"
+  },
+  "iron_marrow": {
+    "name": "铁骨髓",
+    "rarity": "common",
+    "effects": {
+      "low_hp_knockback": 1
+    },
+    "description": "生命低于 35% 时，近战击退大幅提高（每房 1 次，纯粹保命、不加伤害）。不再给生命/连锁。"
+  },
+  "grey_nerve": {
+    "name": "灰质神经",
+    "rarity": "uncommon",
+    "effects": {
+      "attack_speed": 0.07,
+      "lifesteal": 0.03
+    },
+    "retired": true,
+    "merged_into": "wire_loop"
+  },
+  "cold_lens": {
+    "name": "冷透镜",
+    "rarity": "common",
+    "effects": {
+      "crit_chance": 0.02,
+      "crit_weak_point": 1
+    },
+    "description": "暴击率 +2%；首次暴击精英/首领时标出破绽 2 秒，破绽期间你打它伤害 +5%。"
+  },
+  "short_fuse": {
+    "name": "短引信",
+    "rarity": "rare",
+    "effects": {
+      "crit_damage": 0.08,
+      "crit_windup_cut": 1
+    },
+    "description": "暴伤 +8%（分裂已移除）；暴击会削减目标蓄力条：普通敌 15%、首领 8%。"
+  },
+  "twin_bore": {
+    "name": "双孔弹膛",
+    "rarity": "uncommon",
+    "effects": {
+      "split": 1
+    },
+    "retired": true,
+    "merged_into": "split_prism"
+  },
+  "hollow_tip": {
+    "name": "空尖弹头",
+    "rarity": "rare",
+    "effects": {
+      "pierce": 1,
+      "damage": 0.08
+    },
+    "retired": true,
+    "merged_into": "deep_drill"
+  },
+  "seeking_vein": {
+    "name": "寻的血脉",
+    "rarity": "epic",
+    "effects": {
+      "far_mark": 1
+    },
+    "description": "标记「离你最远」的敌人，武器优先索敌它；击杀后标记转移。标记不加伤害。不再给追踪。"
+  },
+  "bounce_core": {
+    "name": "回弹核心",
+    "rarity": "rare",
+    "effects": {
+      "ricochet": 1,
+      "damage": -0.05
+    },
+    "retired": true,
+    "merged_into": "refraction_core"
+  },
+  "ember_sac": {
+    "name": "余烬囊",
+    "rarity": "uncommon",
+    "effects": {
+      "element_power": 0.084,
+      "echo_pulse": 1
+    },
+    "cooldowns": {
+      "echo_pulse": 0.3
+    }
+  },
+  "frost_ash": {
+    "name": "霜灰",
+    "rarity": "rare",
+    "effects": {
+      "element_power": 0.05,
+      "frost_reaction_explode": 1
+    },
+    "description": "元素强度 +5%；只有冻结/碎冰类反应才附带小爆炸（该次反应强度的 20%、半径 16）。"
+  },
+  "spare_plating": {
+    "name": "备用装甲片",
+    "rarity": "uncommon",
+    "effects": {
+      "max_health": 20,
+      "move_speed": -0.04
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "quick_ankle": {
+    "name": "疾行踝",
+    "rarity": "common",
+    "effects": {
+      "move_speed": 0.08
+    }
+  },
+  "phase_mesh": {
+    "name": "相位网",
+    "rarity": "rare",
+    "effects": {
+      "phase_through": 1
+    },
+    "description": "闪避后 0.35 秒内可以穿过敌人与敌弹（不造成伤害），每房最多 4 次。"
+  },
+  "magnet_lodestone": {
+    "name": "磁吸石",
+    "rarity": "common",
+    "effects": {
+      "pickup_range": 0.245,
+      "kill_burst": 1.0
+    }
+  },
+  "coin_sieve": {
+    "name": "金币筛",
+    "rarity": "uncommon",
+    "effects": {
+      "gold_magnet": 1
+    },
+    "description": "自动吸取场上已掉落的金币；经验与道具仍要靠走位拾取。不再给伤害和追踪。"
+  },
+  "greedy_purse": {
+    "name": "饕餮钱袋",
+    "rarity": "rare",
+    "effects": {
+      "max_health": -7.0,
+      "coin_toss": 1,
+      "gold_loss_on_hit": 1
+    },
+    "description": "拾取金币时甩出一枚低伤投币弹（每房最多 12 次）；受击时丢掉还没吸到的地上金币的 10%。不再给伤害与分裂。"
+  },
+  "heavy_piston": {
+    "name": "重活塞",
+    "rarity": "uncommon",
+    "effects": {
+      "knockback": 0.28,
+      "split": 1
+    }
+  },
+  "shock_plate": {
+    "name": "震荡板",
+    "rarity": "rare",
+    "effects": {
+      "knockback": 0.42,
+      "attack_speed": -0.056,
+      "echo_pulse": 1
+    },
+    "cooldowns": {
+      "echo_pulse": 0.3
+    }
+  },
+  "lightstep_charm": {
+    "name": "轻步符",
+    "rarity": "rare",
+    "effects": {
+      "dodge_cooldown": -0.35,
+      "echo_pulse": 1
+    },
+    "cooldowns": {
+      "echo_pulse": 0.3
+    },
+    "retired": true,
+    "merged_into": "quick_ankle"
+  },
+  "glass_heel": {
+    "name": "玻璃鞋跟",
+    "rarity": "epic",
+    "effects": {
+      "dodge_cooldown": -0.56,
+      "max_health": -8.4,
+      "pierce": 1
+    },
+    "retired": true,
+    "merged_into": "quick_ankle"
+  },
+  "fan_plate": {
+    "name": "扇面导板",
+    "rarity": "rare",
+    "effects": {
+      "dodge_fan_shards": 1
+    },
+    "description": "每次闪避结束向身后甩三片低伤碎片，每房最多 10 次。不再给分裂。"
+  },
+  "long_barrel": {
+    "name": "长管",
+    "rarity": "common",
+    "effects": {
+      "damage": 0.03,
+      "ranged_barrel": 1
+    },
+    "description": "只强化远程武器：伤害 +3%、弹速 +25%，但发射间隔 +8%。不再额外扣攻速。"
+  },
+  "quick_bolt": {
+    "name": "速射栓",
+    "rarity": "uncommon",
+    "effects": {
+      "attack_speed": 0.098,
+      "damage": -0.028,
+      "slow_on_hit": 1.0
+    },
+    "retired": true,
+    "merged_into": "wire_loop"
+  },
+  "deep_drill": {
+    "name": "深钻头",
+    "rarity": "epic",
+    "effects": {
+      "pierce": 1,
+      "shield_pierce": 1,
+      "attack_speed": -0.1
+    },
+    "description": "穿透 +1；停火蓄势 0.5 秒后的第一发可以穿过护盾（蓄势期间攻速 −10%）。不再给通用伤害。"
+  },
+  "echo_chamber": {
+    "name": "回声室",
+    "rarity": "epic",
+    "effects": {
+      "echo_pulse": 1
+    },
+    "description": "回声伤害固定为原命中的 25%，每 0.8 秒一次；回声本身不再触发任何道具。"
+  },
+  "carve_rune": {
+    "name": "刻痕符文",
+    "rarity": "rare",
+    "effects": {
+      "element_swap_generic": 1
+    },
+    "description": "弹体穿过元素区域时改变一次元素，伤害不增加。不再给弹跳。"
+  },
+  "storm_bottle": {
+    "name": "风暴瓶",
+    "rarity": "epic",
+    "effects": {
+      "element_power": 0.08,
+      "spell_puddle": 1
+    },
+    "description": "元素强度 +8%；每房第一次施法会在脚下留下一处元素水洼（同屏最多 1 处）。"
+  },
+  "venom_vial": {
+    "name": "毒液瓶",
+    "rarity": "uncommon",
+    "effects": {
+      "element_power": 0.04,
+      "toxin_trail": 1
+    },
+    "description": "元素强度 +4%；命中改为施加毒素附着，中毒敌移动时留下短毒迹（同一目标 3 秒一次）。不再给伤害。"
+  },
+  "arcane_lens": {
+    "name": "奥术镜片",
+    "rarity": "rare",
+    "effects": {
+      "element_power": 0.112,
+      "crit_damage": 0.07,
+      "homing": 150
+    }
+  },
+  "carapace": {
+    "name": "甲壳",
+    "rarity": "uncommon",
+    "effects": {
+      "max_health": 16.8,
+      "attack_speed": -0.035,
+      "split": 1
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "second_wind": {
+    "name": "第二口气",
+    "rarity": "epic",
+    "effects": {
+      "max_health": 32,
+      "crit_chance": -0.03
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "thin_cloak": {
+    "name": "薄斗篷",
+    "rarity": "common",
+    "effects": {
+      "dodge_cooldown": -0.175,
+      "heal_on_kill": 0.4
+    },
+    "retired": true,
+    "merged_into": "quick_ankle"
+  },
+  "anchor_weight": {
+    "name": "锚重",
+    "rarity": "common",
+    "effects": {
+      "knockback": 0.25
+    },
+    "description": "击退 +25%（§13.8.4：普通档只留一项可堆叠数值，移速惩罚移除）。"
+  },
+  "fortune_coin": {
+    "name": "幸运币",
+    "rarity": "rare",
+    "effects": {
+      "pickup_range": 0.105,
+      "damage": 0.042,
+      "heal_on_kill": 0.7
+    },
+    "retired": true,
+    "merged_into": "leech_fang"
+  },
+  "salvage_hook": {
+    "name": "打捞钩",
+    "rarity": "uncommon",
+    "effects": {
+      "pickup_range": 0.45
+    },
+    "retired": true,
+    "merged_into": "magnet_lodestone"
+  },
+  "glass_cannon": {
+    "name": "玻璃炮",
+    "rarity": "epic",
+    "effects": {
+      "damage": 0.08,
+      "max_health": -17.5,
+      "glass_cannon_focus": 1
+    },
+    "description": "伤害 +8%；每房开始时选定一把武器伤害 +25%，其余武器 −10%，进房后不能更改。连锁已移除。"
+  },
+  "hair_trigger": {
+    "name": "轻触扳机",
+    "rarity": "rare",
+    "effects": {
+      "attack_speed": 0.05,
+      "crit_chance": -0.035,
+      "idle_windup": 1
+    },
+    "description": "攻速 +5%、暴击率 −3.5%；武器停火超过 2 秒后，下一次齐射间隔 −20%（触发后重新计时）。连锁已移除。"
+  },
+  "iron_lung": {
+    "name": "铁肺",
+    "rarity": "uncommon",
+    "effects": {
+      "move_speed": 0.084,
+      "damage": -0.035,
+      "homing": 150
+    },
+    "retired": true,
+    "merged_into": "hunter_compass"
+  },
+  "gambler_die": {
+    "name": "赌徒骰",
+    "rarity": "epic",
+    "effects": {
+      "crit_chance": 0.04,
+      "crit_damage": 0.1,
+      "max_health": -10.0,
+      "gambler_lock": 1
+    },
+    "description": "暴击率 +4%、暴伤 +10%、生命上限 −10；每房随机封锁一个武器槽 6 秒（拾取齿轮可提前解除）。"
+  },
+  "steady_hand": {
+    "name": "稳手",
+    "rarity": "rare",
+    "effects": {
+      "crit_chance": 0.07,
+      "attack_speed": -0.042,
+      "slow_on_hit": 1.0
+    }
+  },
+  "ember_brand": {
+    "name": "余烬烙印",
+    "rarity": "rare",
+    "effects": {
+      "kill_burst": 1.0
+    }
+  },
+  "blast_seed": {
+    "name": "爆裂种",
+    "rarity": "epic",
+    "effects": {
+      "blast_seed": 1
+    },
+    "description": "精英死亡后留下 3 枚不伤人的种子；你的武器击中种子会让它沿弹道弹射，撞击时造成一次弱冲击。"
+  },
+  "thorn_mantle": {
+    "name": "荆棘披风",
+    "rarity": "rare",
+    "effects": {
+      "hurt_thorns": 14.0
+    }
+  },
+  "retort_shell": {
+    "name": "反诘壳",
+    "rarity": "epic",
+    "effects": {
+      "hurt_thorns": 26.0,
+      "move_speed": -0.06
+    },
+    "retired": true,
+    "merged_into": "thorn_mantle"
+  },
+  "leech_fang": {
+    "name": "汲血獠牙",
+    "rarity": "rare",
+    "effects": {
+      "heal_on_kill": 0.7
+    }
+  },
+  "vampire_lathe": {
+    "name": "血旋刃",
+    "rarity": "epic",
+    "effects": {
+      "heal_on_kill": 1.0,
+      "damage": -0.06
+    }
+  },
+  "merchant_seal": {
+    "name": "行商印",
+    "rarity": "uncommon",
+    "effects": {
+      "gold_gain": 0.175,
+      "pierce": 1
+    },
+    "retired": true,
+    "merged_into": "magnet_lodestone"
+  },
+  "prospector_glass": {
+    "name": "探矿镜",
+    "rarity": "rare",
+    "effects": {
+      "luck": 0.084,
+      "pickup_range": 0.14,
+      "kill_burst": 1.0
+    },
+    "retired": true,
+    "merged_into": "magnet_lodestone"
+  },
+  "sentry_kit": {
+    "name": "哨戒套件",
+    "rarity": "rare",
+    "effects": {
+      "room_turret": 1
+    }
+  },
+  "twin_sentry": {
+    "name": "双哨戒",
+    "rarity": "epic",
+    "effects": {
+      "twin_sentry": 1
+    },
+    "description": "部署一座双管交替炮台：两门炮口轮流打不同角度，总输出不超过基础炮台的 1.2 倍。"
+  },
+  "spore_sac": {
+    "name": "孢子囊",
+    "rarity": "rare",
+    "effects": {
+      "heal_spore": 1
+    }
+  },
+  "bronze_scale": {
+    "name": "青铜鳞",
+    "rarity": "common",
+    "effects": {
+      "max_health": 7.0,
+      "knockback": 0.07,
+      "heal_on_kill": 0.4
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "hollow_bone": {
+    "name": "空骨髓",
+    "rarity": "common",
+    "effects": {
+      "attack_speed": 0.06,
+      "max_health": -4
+    },
+    "retired": true,
+    "merged_into": "wire_loop"
+  },
+  "split_shaft": {
+    "name": "分叉杆",
+    "rarity": "uncommon",
+    "effects": {
+      "split": 1,
+      "attack_speed": -0.04
+    },
+    "retired": true,
+    "merged_into": "split_prism"
+  },
+  "needle_pack": {
+    "name": "针囊",
+    "rarity": "uncommon",
+    "effects": {
+      "pierce": 1,
+      "damage": -0.03
+    },
+    "retired": true,
+    "merged_into": "deep_drill"
+  },
+  "glass_edge": {
+    "name": "玻璃刃",
+    "rarity": "uncommon",
+    "effects": {
+      "crit_damage": 0.154,
+      "slow_on_hit": 1.0
+    }
+  },
+  "gutter_charm": {
+    "name": "沟渠符",
+    "rarity": "uncommon",
+    "effects": {
+      "pickup_range": 0.21,
+      "move_speed": 0.028,
+      "hurt_thorns": 12.0
+    },
+    "retired": true,
+    "merged_into": "thorn_mantle"
+  },
+  "copper_band": {
+    "name": "铜环",
+    "rarity": "uncommon",
+    "effects": {
+      "element_power": 0.09
+    },
+    "retired": true,
+    "merged_into": "salt_pouch"
+  },
+  "stone_heart": {
+    "name": "石心",
+    "rarity": "rare",
+    "effects": {
+      "max_health": 19.6,
+      "crit_chance": -0.028,
+      "heal_on_kill": 0.7
+    },
+    "retired": true,
+    "merged_into": "leech_fang"
+  },
+  "wind_cutter": {
+    "name": "风刃",
+    "rarity": "rare",
+    "effects": {
+      "move_speed": 0.105,
+      "damage": -0.028,
+      "explode_on_hit": 1.0
+    },
+    "cooldowns": {
+      "explode_on_hit": 0.3
+    }
+  },
+  "bone_crown": {
+    "name": "骨冠",
+    "rarity": "rare",
+    "effects": {
+      "crit_chance": 0.09,
+      "max_health": -6
+    },
+    "retired": true,
+    "merged_into": "cold_lens"
+  },
+  "iron_mask": {
+    "name": "铁面",
+    "rarity": "rare",
+    "effects": {
+      "knockback": 0.35,
+      "attack_speed": -0.042,
+      "pierce": 1
+    }
+  },
+  "ember_knot": {
+    "name": "余烬结",
+    "rarity": "rare",
+    "effects": {
+      "element_power": 0.05,
+      "ember_death_line": 1
+    },
+    "description": "元素强度 +5%（弹跳已移除）；燃烧中的敌人死亡后留下 0.6 秒火线，每房最多 8 次。"
+  },
+  "quick_suture": {
+    "name": "速缝线",
+    "rarity": "rare",
+    "effects": {
+      "heal_on_kill": 0.7,
+      "max_health": -5
+    },
+    "retired": true,
+    "merged_into": "leech_fang"
+  },
+  "delver_lamp": {
+    "name": "掘进灯",
+    "rarity": "rare",
+    "effects": {
+      "luck": 0.07,
+      "damage": 0.035,
+      "explode_on_hit": 1.0
+    },
+    "cooldowns": {
+      "explode_on_hit": 0.3
+    }
+  },
+  "sunder_plate": {
+    "name": "断板",
+    "rarity": "rare",
+    "effects": {
+      "kill_burst": 1.3,
+      "attack_speed": -0.05
+    },
+    "retired": true,
+    "merged_into": "ember_brand"
+  },
+  "hooked_chain": {
+    "name": "钩链",
+    "rarity": "rare",
+    "effects": {
+      "hurt_thorns": 10.0,
+      "knockback": 0.2
+    },
+    "retired": true,
+    "merged_into": "thorn_mantle"
+  },
+  "arc_coil": {
+    "name": "弧线圈",
+    "rarity": "epic",
+    "effects": {
+      "element_power": 0.07,
+      "reaction_explode": 1
+    },
+    "description": "元素强度 +7%（暴伤已移除）；只有元素反应时触发小爆炸：反应伤害的 20%、半径 16。"
+  },
+  "twin_soul": {
+    "name": "双生魂",
+    "rarity": "epic",
+    "effects": {
+      "twin_mirror": 1
+    },
+    "description": "每次武器齐射额外复制一枚弹体（复制伤害 35%），每 0.8 秒一次。不再给分裂。"
+  },
+  "deep_pocket": {
+    "name": "深口袋",
+    "rarity": "epic",
+    "effects": {
+      "discount_chip": 1
+    },
+    "description": "每房第一次在商店买东西后，会得到一枚只能抵锻造费的折扣筹码。不再给金币/拾取/回血加成。"
+  },
+  "glass_lattice": {
+    "name": "玻璃格",
+    "rarity": "epic",
+    "effects": {
+      "lattice_line": 1
+    },
+    "description": "暴击命中会在目标与最近的敌人之间拉出一条晶格连线；让你的下一枚弹穿过连线会触发一次小范围减速。"
+  },
+  "rust_nail": {
+    "name": "锈钉",
+    "rarity": "common",
+    "effects": {
+      "nail_pin": 1
+    },
+    "description": "命中后把普通敌钉住 0.25 秒（每个目标 2 秒一次）；首领只减速 5%、持续 0.5 秒。不再给通用伤害。"
+  },
+  "salt_pouch": {
+    "name": "盐袋",
+    "rarity": "common",
+    "effects": {
+      "element_power": 0.035,
+      "hurt_thorns": 12.0
+    }
+  },
+  "wire_loop": {
+    "name": "线圈环",
+    "rarity": "common",
+    "effects": {
+      "attack_speed": 0.02,
+      "dodge_reload": 1
+    },
+    "description": "攻速 +2%；每次闪避后，下一次装填速度 +15%（不与攻速乘区相乘）。"
+  },
+  "tallow_candle": {
+    "name": "脂烛",
+    "rarity": "common",
+    "effects": {
+      "pickup_range": 0.105,
+      "split": 1
+    }
+  },
+  "chipped_fang": {
+    "name": "缺口獠牙",
+    "rarity": "common",
+    "effects": {
+      "crit_damage": 0.084,
+      "kill_burst": 1.0
+    }
+  },
+  "sodden_wrap": {
+    "name": "湿布裹",
+    "rarity": "uncommon",
+    "effects": {
+      "max_health": 9.8,
+      "move_speed": -0.014,
+      "ricochet": 1
+    },
+    "retired": true,
+    "merged_into": "refraction_core"
+  },
+  "drift_gear": {
+    "name": "漂移齿轮",
+    "rarity": "uncommon",
+    "effects": {
+      "move_speed": 0.063,
+      "knockback": -0.07,
+      "pierce": 1
+    },
+    "retired": true,
+    "merged_into": "deep_drill"
+  },
+  "spent_casing": {
+    "name": "废壳",
+    "rarity": "uncommon",
+    "effects": {
+      "ricochet": 1
+    },
+    "retired": true,
+    "merged_into": "refraction_core"
+  },
+  "hunter_tag": {
+    "name": "猎标",
+    "rarity": "uncommon",
+    "effects": {
+      "damage": 0.03,
+      "hunter_mark": 1
+    },
+    "description": "伤害 +3%；精英/首领被标记后，每 2 秒对它的首次命中额外造成一次「基础伤害的 25%」。不再给暴击率。"
+  },
+  "bone_flute": {
+    "name": "骨笛",
+    "rarity": "uncommon",
+    "effects": {
+      "element_power": 0.06,
+      "heal_on_kill": 0.35
+    },
+    "description": "元素强度 +6%、击杀回血 0.35（§13.8.4：罕见档只留两个效果，攻速移除）。"
+  },
+  "ember_ash": {
+    "name": "余烬灰",
+    "rarity": "rare",
+    "effects": {
+      "kill_burst": 0.8,
+      "element_power": 0.08
+    },
+    "retired": true,
+    "merged_into": "ember_brand"
+  },
+  "quiet_step": {
+    "name": "静步垫",
+    "rarity": "rare",
+    "effects": {
+      "quiet_step": 1
+    },
+    "description": "完美闪避后 0.3 秒内锁定闪避方向开火、下一发穿透 +1（不再减冷却、不再点燃）。"
+  },
+  "thorn_ring": {
+    "name": "棘环",
+    "rarity": "rare",
+    "effects": {
+      "hurt_thorns": 16.0,
+      "max_health": -6
+    },
+    "retired": true,
+    "merged_into": "thorn_mantle"
+  },
+  "grave_coin": {
+    "name": "墓币",
+    "rarity": "rare",
+    "effects": {
+      "gold_gain": 0.21,
+      "luck": 0.042,
+      "homing": 150
+    },
+    "retired": true,
+    "merged_into": "hunter_compass"
+  },
+  "whet_stone": {
+    "name": "磨石",
+    "rarity": "rare",
+    "effects": {
+      "damage": 0.04,
+      "attack_speed": -0.035,
+      "armor_break": 1
+    },
+    "description": "伤害 +4%、攻速 −3.5%；近战对同一目标命中第 3 次时破甲 2 秒（首领 1 秒），破甲期间受伤 ×1.5。"
+  },
+  "gale_charm": {
+    "name": "疾风符",
+    "rarity": "rare",
+    "effects": {
+      "attack_speed": 0.126,
+      "crit_damage": -0.035,
+      "pierce": 1
+    },
+    "retired": true,
+    "merged_into": "wire_loop"
+  },
+  "spore_crown": {
+    "name": "孢子冠",
+    "rarity": "epic",
+    "effects": {
+      "heal_spore": 1,
+      "max_health": 12
+    }
+  },
+  "sentry_relay": {
+    "name": "哨戒中继",
+    "rarity": "epic",
+    "effects": {
+      "room_turret": 1
+    },
+    "retired": true,
+    "merged_into": "sentry_kit"
+  },
+  "void_lens": {
+    "name": "虚空镜",
+    "rarity": "epic",
+    "effects": {
+      "element_power": 0.06,
+      "element_swap": 1
+    },
+    "description": "元素强度 +6%（追踪已移除）；法术弹穿过元素区域时改成该区域的元素，只换属性、不额外加伤。"
+  },
+  "sun_shard": {
+    "name": "日芒片",
+    "rarity": "epic",
+    "effects": {
+      "crit_chance": 0.07,
+      "crit_damage": 0.21,
+      "max_health": -8.4,
+      "kill_burst": 1.0
+    },
+    "retired": true,
+    "merged_into": "cold_lens"
+  },
+  "pitted_coin": {
+    "name": "麻点币",
+    "rarity": "common",
+    "effects": {
+      "gold_gain": 0.084,
+      "chain_hit": 1.0
+    },
+    "cooldowns": {
+      "chain_hit": 0.3
+    },
+    "retired": true,
+    "merged_into": "magnet_lodestone"
+  },
+  "thin_wire": {
+    "name": "细线",
+    "rarity": "common",
+    "effects": {
+      "pickup_range": 0.084,
+      "explode_on_hit": 1.0
+    },
+    "cooldowns": {
+      "explode_on_hit": 0.3
+    }
+  },
+  "dull_edge": {
+    "name": "钝刃",
+    "rarity": "common",
+    "effects": {
+      "damage": 0.028,
+      "burn_on_hit": 1.0
+    },
+    "retired": true,
+    "merged_into": "rust_nail"
+  },
+  "cracked_bead": {
+    "name": "裂珠",
+    "rarity": "common",
+    "effects": {
+      "crit_chance": 0.014,
+      "pierce": 1
+    }
+  },
+  "soot_smear": {
+    "name": "烟渍",
+    "rarity": "common",
+    "effects": {
+      "element_power": 0.028,
+      "hurt_thorns": 12.0
+    },
+    "retired": true,
+    "merged_into": "salt_pouch"
+  },
+  "slow_wick": {
+    "name": "慢芯",
+    "rarity": "common",
+    "effects": {
+      "attack_speed": 0.028,
+      "chain_hit": 1.0
+    },
+    "cooldowns": {
+      "chain_hit": 0.3
+    }
+  },
+  "heavy_pin": {
+    "name": "重针",
+    "rarity": "common",
+    "effects": {
+      "knockback": 0.084,
+      "burn_on_hit": 1.0
+    }
+  },
+  "frayed_cord": {
+    "name": "散绳",
+    "rarity": "common",
+    "effects": {
+      "move_speed": 0.035,
+      "slow_on_hit": 1.0
+    }
+  },
+  "bone_needle": {
+    "name": "骨针",
+    "rarity": "common",
+    "effects": {
+      "crit_damage": 0.08
+    }
+  },
+  "chalk_mark": {
+    "name": "粉笔记",
+    "rarity": "common",
+    "effects": {
+      "luck": 0.03
+    }
+  },
+  "brass_clasp": {
+    "name": "黄铜扣",
+    "rarity": "uncommon",
+    "effects": {
+      "max_health": 11.2,
+      "lifesteal": 0.03
+    }
+  },
+  "quill_tip": {
+    "name": "羽笔尖",
+    "rarity": "uncommon",
+    "effects": {
+      "damage": 0.056,
+      "orbit_shard": 1
+    },
+    "retired": true,
+    "merged_into": "rust_nail"
+  },
+  "tangled_mesh": {
+    "name": "乱网",
+    "rarity": "uncommon",
+    "effects": {
+      "hurt_thorns": 8.0
+    },
+    "retired": true,
+    "merged_into": "thorn_mantle"
+  },
+  "hollow_reel": {
+    "name": "空卷筒",
+    "rarity": "uncommon",
+    "effects": {
+      "echo_pulse": 1
+    },
+    "cooldowns": {
+      "echo_pulse": 0.3
+    },
+    "retired": true,
+    "merged_into": "echo_shard"
+  },
+  "trapper_hook": {
+    "name": "陷猎钩",
+    "rarity": "rare",
+    "effects": {
+      "kill_burst": 1.1
+    },
+    "retired": true,
+    "merged_into": "ember_brand"
+  },
+  "still_water": {
+    "name": "静水",
+    "rarity": "rare",
+    "effects": {
+      "element_power": 0.119,
+      "move_speed": -0.021,
+      "orbit_shard": 1
+    },
+    "retired": true,
+    "merged_into": "salt_pouch"
+  },
+  "cinder_mail": {
+    "name": "烬锁甲",
+    "rarity": "rare",
+    "effects": {
+      "cinder_shards": 1
+    },
+    "description": "受击后外壳碎片沿受击方向弹出，击退近身敌人（每 2 秒一次，伤害很低）。不再给生命/攻速/弹跳。"
+  },
+  "bright_lens": {
+    "name": "明镜",
+    "rarity": "rare",
+    "effects": {
+      "crit_chance": 0.03,
+      "crit_illuminate": 1
+    },
+    "description": "暴击率 +3%（暴伤已移除）；暴击时短暂照亮目标的弹幕来源，只提供信息、不增伤。"
+  },
+  "hunger_nail": {
+    "name": "饥钉",
+    "rarity": "rare",
+    "effects": {
+      "heal_on_kill": 0.7
+    },
+    "retired": true,
+    "merged_into": "leech_fang"
+  },
+  "gale_boots": {
+    "name": "疾风靴",
+    "rarity": "rare",
+    "effects": {
+      "gale_push": 1
+    },
+    "description": "连续移动满 1 秒后停下会释放一道方向性推波：推动普通敌、也会推动场地元素，不造成伤害。"
+  },
+  "rune_chip": {
+    "name": "符文碎片",
+    "rarity": "common",
+    "effects": {
+      "element_power": 0.042,
+      "ricochet": 1
+    },
+    "retired": true,
+    "merged_into": "refraction_core"
+  },
+  "wire_spool": {
+    "name": "线轴",
+    "rarity": "common",
+    "effects": {
+      "attack_speed": 0.035,
+      "pierce": 1
+    },
+    "retired": true,
+    "merged_into": "deep_drill"
+  },
+  "mend_patch": {
+    "name": "补片",
+    "rarity": "common",
+    "effects": {
+      "max_health": 5.6,
+      "hurt_thorns": 12.0
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "slick_grip": {
+    "name": "滑握把",
+    "rarity": "common",
+    "effects": {
+      "move_speed": 0.042,
+      "ricochet": 1
+    },
+    "retired": true,
+    "merged_into": "refraction_core"
+  },
+  "tally_bead": {
+    "name": "计数珠",
+    "rarity": "common",
+    "effects": {
+      "gold_gain": 0.07,
+      "slow_on_hit": 1.0
+    },
+    "retired": true,
+    "merged_into": "magnet_lodestone"
+  },
+  "glass_bead": {
+    "name": "玻璃珠",
+    "rarity": "uncommon",
+    "effects": {
+      "crit_chance": 0.05
+    },
+    "retired": true,
+    "merged_into": "cold_lens"
+  },
+  "brass_cage": {
+    "name": "铜笼",
+    "rarity": "uncommon",
+    "effects": {
+      "element_power": 0.07,
+      "lifesteal": 0.03
+    }
+  },
+  "split_prong": {
+    "name": "分叉齿",
+    "rarity": "uncommon",
+    "effects": {
+      "split": 1
+    },
+    "retired": true,
+    "merged_into": "split_prism"
+  },
+  "spring_heel": {
+    "name": "弹簧跟",
+    "rarity": "uncommon",
+    "effects": {
+      "dodge_cooldown": -0.14,
+      "orbit_shard": 1
+    },
+    "retired": true,
+    "merged_into": "quick_ankle"
+  },
+  "oiled_rag": {
+    "name": "油布",
+    "rarity": "uncommon",
+    "effects": {
+      "max_health": -2.8,
+      "melee_lifesteal": 1
+    },
+    "description": "只有近战命中才回血：每次 0.2 点、每秒最多 0.6 点；远程与法术不触发。不再给通用伤害。"
+  },
+  "ash_crown": {
+    "name": "灰冠",
+    "rarity": "rare",
+    "effects": {
+      "ash_crown_line": 1
+    },
+    "description": "击杀燃烧中的敌人后，下一次闪避会沿闪避方向留下一条火线（每房最多 3 次）。不再给击杀爆炸。"
+  },
+  "deep_anchor": {
+    "name": "深锚",
+    "rarity": "rare",
+    "effects": {
+      "knockback": 0.55,
+      "move_speed": -0.05
+    }
+  },
+  "star_needle": {
+    "name": "星针",
+    "rarity": "rare",
+    "effects": {
+      "pierce": 1,
+      "pierce_needle": 1
+    },
+    "description": "穿透 +1（伤害惩罚已移除）；穿透到第 3 个目标后在地面插一枚减速针，不再继续穿透。"
+  },
+  "quiet_lens": {
+    "name": "静镜",
+    "rarity": "rare",
+    "effects": {
+      "crit_damage": 0.196,
+      "crit_chance": -0.021,
+      "slow_on_hit": 1.0
+    }
+  },
+  "gutter_map": {
+    "name": "沟渠图",
+    "rarity": "rare",
+    "effects": {
+      "luck": 0.063,
+      "pickup_range": 0.126,
+      "slow_on_hit": 1.0
+    },
+    "retired": true,
+    "merged_into": "magnet_lodestone"
+  },
+  "thorn_sash": {
+    "name": "棘带",
+    "rarity": "rare",
+    "effects": {
+      "hurt_thorns": 18.0,
+      "attack_speed": -0.04
+    },
+    "retired": true,
+    "merged_into": "thorn_mantle"
+  },
+  "aegis_shard": {
+    "name": "壁片",
+    "rarity": "epic",
+    "effects": {
+      "block_projectile": 1
+    },
+    "description": "每房挡下第一枚可见弹幕，并把它弹开；首领的全屏招式挡不住（按最大生命结算的弹体无效）。"
+  },
+  "hunter_eye": {
+    "name": "猎眼",
+    "rarity": "epic",
+    "effects": {
+      "crit_chance": 0.12,
+      "homing": 120
+    },
+    "retired": true,
+    "merged_into": "cold_lens"
+  },
+  "pyre_core": {
+    "name": "柴核",
+    "rarity": "epic",
+    "effects": {
+      "element_power": 0.06,
+      "burn_spread": 1
+    },
+    "description": "元素强度 +6%（击杀爆发已移除）；每房第一次击杀燃烧中的精英时，把火焰传播给最多 2 个目标。"
+  },
+  "gilded_vein": {
+    "name": "鎏金脉",
+    "rarity": "epic",
+    "effects": {
+      "gilded_choice": 1
+    },
+    "description": "每房第一次击杀精英时，同时掉出一袋金币和一份锻造材料，捡哪个由你决定（只给其一）。"
+  },
+  "lean_strap": {
+    "name": "窄带",
+    "rarity": "common",
+    "effects": {
+      "attack_speed": 0.04
+    },
+    "retired": true,
+    "merged_into": "wire_loop"
+  },
+  "dot_rune": {
+    "name": "点符",
+    "rarity": "common",
+    "effects": {
+      "element_power": 0.035,
+      "ricochet": 1
+    },
+    "retired": true,
+    "merged_into": "refraction_core"
+  },
+  "pale_scale": {
+    "name": "苍鳞",
+    "rarity": "common",
+    "effects": {
+      "max_health": 6.3,
+      "echo_pulse": 1
+    },
+    "cooldowns": {
+      "echo_pulse": 0.3
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "tick_stone": {
+    "name": "刻时石",
+    "rarity": "common",
+    "effects": {
+      "dodge_cooldown": -0.084,
+      "chain_hit": 1.0
+    },
+    "cooldowns": {
+      "chain_hit": 0.3
+    },
+    "retired": true,
+    "merged_into": "quick_ankle"
+  },
+  "spent_primer": {
+    "name": "空底火",
+    "rarity": "common",
+    "effects": {
+      "crit_chance": 0.021,
+      "split": 1
+    },
+    "retired": true,
+    "merged_into": "split_prism"
+  },
+  "hook_barb": {
+    "name": "钩刺",
+    "rarity": "uncommon",
+    "effects": {
+      "hook_snag": 1
+    },
+    "description": "命中后挂住目标 0.6 秒并拖慢它身后的普通敌；首领只减速、不会被拉动。不再给穿透。"
+  },
+  "warm_coil": {
+    "name": "温热线圈",
+    "rarity": "uncommon",
+    "effects": {
+      "element_power": 0.091,
+      "explode_on_hit": 1.0
+    },
+    "cooldowns": {
+      "explode_on_hit": 0.3
+    }
+  },
+  "fray_belt": {
+    "name": "磨带",
+    "rarity": "uncommon",
+    "effects": {
+      "attack_speed": 0.084,
+      "max_health": -3.5,
+      "hurt_thorns": 12.0
+    },
+    "retired": true,
+    "merged_into": "wire_loop"
+  },
+  "salt_ring": {
+    "name": "盐环",
+    "rarity": "uncommon",
+    "effects": {
+      "luck": 0.05,
+      "element_power": 0.06
+    },
+    "retired": true,
+    "merged_into": "salt_pouch"
+  },
+  "bow_string": {
+    "name": "弓弦",
+    "rarity": "uncommon",
+    "effects": {
+      "damage": 0.03,
+      "movement_pierce": 1
+    },
+    "description": "伤害 +3%；连续移动满 1 秒后下一发远程穿透 +1（移速惩罚移除，§13.8.4）。"
+  },
+  "ember_vein": {
+    "name": "余烬脉",
+    "rarity": "rare",
+    "effects": {
+      "ember_vein_mark": 1
+    },
+    "description": "燃烧中的敌人被命中时，会在它脚下引燃一小片油迹（每个目标 2 秒一次），不额外加伤害。"
+  },
+  "mirror_shard": {
+    "name": "镜片",
+    "rarity": "rare",
+    "effects": {
+      "crit_damage": 0.224,
+      "max_health": -4.9,
+      "kill_burst": 1.0
+    },
+    "retired": true,
+    "merged_into": "ember_brand"
+  },
+  "long_sight": {
+    "name": "远视",
+    "rarity": "rare",
+    "effects": {
+      "homing": 140,
+      "damage": 0.05
+    },
+    "retired": true,
+    "merged_into": "hunter_compass"
+  },
+  "quiet_drum": {
+    "name": "静鼓",
+    "rarity": "rare",
+    "effects": {
+      "heal_on_kill": 0.7,
+      "attack_speed": -0.03
+    },
+    "retired": true,
+    "merged_into": "leech_fang"
+  },
+  "iron_will": {
+    "name": "铁志",
+    "rarity": "rare",
+    "effects": {
+      "max_health": 26,
+      "knockback": 0.25
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "gale_sash": {
+    "name": "风带",
+    "rarity": "rare",
+    "effects": {
+      "move_speed": 0.14,
+      "max_health": -4.2,
+      "ricochet": 1
+    },
+    "retired": true,
+    "merged_into": "quick_ankle"
+  },
+  "void_anchor": {
+    "name": "虚空锚",
+    "rarity": "epic",
+    "effects": {
+      "room_turret": 1,
+      "element_power": 0.1
+    },
+    "retired": true,
+    "merged_into": "sentry_kit"
+  },
+  "eclipse_lens": {
+    "name": "蚀镜",
+    "rarity": "epic",
+    "effects": {
+      "crit_chance": 0.112,
+      "crit_damage": 0.245,
+      "max_health": -12.6,
+      "split": 1
+    },
+    "retired": true,
+    "merged_into": "cold_lens"
+  },
+  "pyre_heart": {
+    "name": "柴心",
+    "rarity": "epic",
+    "effects": {
+      "gold_gain": 0.08,
+      "forge_slag": 1
+    },
+    "description": "金币 +8%（击杀爆发已移除）；每房第一次击杀精英后掉落一枚炉渣币，只能抵扣锻造价。"
+  },
+  "warden_seal": {
+    "name": "守望印",
+    "rarity": "epic",
+    "effects": {
+      "hurt_thorns": 30.0,
+      "max_health": 16
+    },
+    "retired": true,
+    "merged_into": "thorn_mantle"
+  },
+  "flint_chip": {
+    "name": "燧石片",
+    "rarity": "common",
+    "effects": {
+      "element_power": 0.028,
+      "explode_on_hit": 1.0
+    },
+    "cooldowns": {
+      "explode_on_hit": 0.3
+    },
+    "retired": true,
+    "merged_into": "salt_pouch"
+  },
+  "wax_seal": {
+    "name": "蜡封",
+    "rarity": "common",
+    "effects": {
+      "max_health": 4.9,
+      "homing": 150
+    },
+    "retired": true,
+    "merged_into": "hunter_compass"
+  },
+  "bent_nail": {
+    "name": "弯钉",
+    "rarity": "common",
+    "effects": {
+      "damage": 0.021,
+      "crit_chance": 0.014,
+      "lifesteal": 0.03
+    },
+    "retired": true,
+    "merged_into": "rust_nail"
+  },
+  "spool_thread": {
+    "name": "缠线",
+    "rarity": "common",
+    "effects": {
+      "pickup_range": 0.07,
+      "chain_hit": 1.0
+    },
+    "cooldowns": {
+      "chain_hit": 0.3
+    }
+  },
+  "dull_brass": {
+    "name": "暗铜",
+    "rarity": "common",
+    "effects": {
+      "gold_gain": 0.056,
+      "hurt_thorns": 12.0
+    },
+    "retired": true,
+    "merged_into": "magnet_lodestone"
+  },
+  "salt_crust": {
+    "name": "盐壳",
+    "rarity": "uncommon",
+    "effects": {
+      "element_power": 0.056,
+      "knockback": 0.07,
+      "echo_pulse": 1
+    },
+    "cooldowns": {
+      "echo_pulse": 0.3
+    },
+    "retired": true,
+    "merged_into": "echo_shard"
+  },
+  "chalk_dust": {
+    "name": "粉笔灰",
+    "rarity": "uncommon",
+    "effects": {
+      "luck": 0.028,
+      "slow_on_hit": 1.0
+    }
+  },
+  "hooked_wire": {
+    "name": "弯钩丝",
+    "rarity": "uncommon",
+    "effects": {
+      "pierce": 1
+    },
+    "retired": true,
+    "merged_into": "deep_drill"
+  },
+  "stout_cord": {
+    "name": "粗绳",
+    "rarity": "uncommon",
+    "effects": {
+      "burn_on_hit": 1.0,
+      "max_health": 10.0
+    },
+    "description": "命中点燃 + 生命上限 +10（§13.8.4：移速惩罚移除）。"
+  },
+  "spark_disc": {
+    "name": "火花盘",
+    "rarity": "uncommon",
+    "effects": {
+      "attack_speed": 0.063,
+      "split": 1
+    },
+    "retired": true,
+    "merged_into": "wire_loop"
+  },
+  "ashen_seal": {
+    "name": "灰封",
+    "rarity": "rare",
+    "effects": {
+      "kill_burst": 1.5
+    },
+    "retired": true,
+    "merged_into": "ember_brand"
+  },
+  "gut_hook": {
+    "name": "肠钩",
+    "rarity": "rare",
+    "effects": {
+      "heal_on_kill": 0.7,
+      "knockback": 0.2
+    },
+    "retired": true,
+    "merged_into": "leech_fang"
+  },
+  "prism_bead": {
+    "name": "棱珠",
+    "rarity": "rare",
+    "effects": {
+      "crit_damage": 0.07,
+      "slow_on_hit": 1,
+      "crit_slow_bonus": 1
+    },
+    "description": "暴伤 +7%；命中减速 4%/0.7 秒，暴击时提升到 10%/0.7 秒（不额外增伤）。"
+  },
+  "long_scope": {
+    "name": "长镜",
+    "rarity": "rare",
+    "effects": {
+      "scope_preview": 1
+    },
+    "description": "进房标出一个远程敌的下一次攻击落点；闪避离开标记区后获得 2 秒拾取吸附。不再给追踪和暴击。"
+  },
+  "ward_plate": {
+    "name": "护板",
+    "rarity": "rare",
+    "effects": {
+      "max_health": 24,
+      "hurt_thorns": 12.0
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "storm_knot": {
+    "name": "风暴结",
+    "rarity": "rare",
+    "effects": {
+      "element_power": 0.05,
+      "storm_jump": 1
+    },
+    "description": "元素强度 +5%；雷附着敌人被近战命中时，向最近目标跳一次电（1 秒冷却）。攻速与穿透已移除。"
+  },
+  "grey_mantle": {
+    "name": "灰披",
+    "rarity": "epic",
+    "effects": {
+      "max_health": 23.8,
+      "element_power": 0.084,
+      "lifesteal": 0.03
+    },
+    "retired": true,
+    "merged_into": "iron_marrow"
+  },
+  "vault_key": {
+    "name": "库钥",
+    "rarity": "epic",
+    "effects": {
+      "vault_peek": 1
+    },
+    "description": "每次进商店可以免费看清一件被遮挡商品的完整说明（不能免费购买或刷新）。"
+  },
+  "thorn_pyre": {
+    "name": "棘柴",
+    "rarity": "epic",
+    "effects": {
+      "thorn_pyre": 1
+    },
+    "description": "受击后下一次元素反应范围扩大，但该反应冷却 +1 秒；每房只触发一次。不再给击杀爆炸和反伤。"
+  },
+  "sentry_eye": {
+    "name": "哨眼",
+    "rarity": "epic",
+    "effects": {
+      "turret_mark": 1
+    },
+    "description": "炮台开火时会标记目标；你命中被标记的目标会削减它的蓄力条。炮台本身不额外增加。"
+  },
+  "heart_cinder": {
+    "name": "心炭",
+    "rarity": "legendary",
+    "effects": {
+      "kill_burst": 2.5,
+      "heal_on_kill": 1.2,
+      "max_health": 20
+    }
+  },
+  "decoy_doll": {
+    "name": "诱饵假人",
+    "rarity": "rare",
+    "effects": {
+      "decoy": 1,
+      "max_health": -6
+    }
+  },
+  "twin_decoy": {
+    "name": "双诱饵",
+    "rarity": "epic",
+    "effects": {
+      "decoy": 2,
+      "attack_speed": -0.06
+    }
+  },
+  "cold_aura": {
+    "name": "寒域环",
+    "rarity": "rare",
+    "effects": {
+      "slow_field": 1.0
+    }
+  },
+  "deep_frost": {
+    "name": "深霜域",
+    "rarity": "epic",
+    "effects": {
+      "slow_field": 1.8,
+      "damage": -0.05
+    }
+  },
+  "hunt_swarm_pod": {
+    "name": "追猎蜂群舱",
+    "rarity": "epic",
+    "effects": {
+      "scout_bees": 1
+    },
+    "description": "进房放出 3 只侦察蜂，分别标出 3 个不同敌人的位置；只提供索敌信息，不造成伤害。"
+  },
+  "stasis_pylon": {
+    "name": "凝滞力场桩",
+    "rarity": "rare",
+    "effects": {
+      "slow_field": 1.0
+    }
+  },
+  "mirror_turret": {
+    "name": "镜像炮台",
+    "rarity": "rare",
+    "effects": {
+      "mirror_stand": 1
+    },
+    "description": "每房立一面镜台：拦截并反射进入正面的第一枚普通弹，之后每 4 秒充能一次。不再给炮台与回声。"
+  },
+  "sprout_hatchery": {
+    "name": "灵芽孵化器",
+    "rarity": "epic",
+    "effects": {
+      "mutable_spore": 1
+    },
+    "description": "每房放一颗可被元素改造的孢子：火让它爆开击退、冰让它结成掩护、雷让它传导一次电。"
+  },
+  "sunder_pylon": {
+    "name": "断界电塔",
+    "rarity": "epic",
+    "effects": {
+      "chain_hit": 1.0,
+      "element_power": 0.1
+    }
+  },
+  "beacon_turret": {
+    "name": "信标炮塔",
+    "rarity": "common",
+    "effects": {
+      "room_turret": 1
+    },
+    "retired": true,
+    "merged_into": "sentry_kit"
+  },
+  "orbit_relay": {
+    "name": "环轨中继器",
+    "rarity": "rare",
+    "effects": {
+      "orbit_shard": 1,
+      "element_power": 0.08
+    }
+  },
+  "rune_tower_seed": {
+    "name": "符文塔种子",
+    "rarity": "rare",
+    "effects": {
+      "rune_tower": 1
+    },
+    "description": "每房自动部署一座符文塔，命中的敌人减速"
+  },
+  "repair_drone_kit": {
+    "name": "维修蜘蛛",
+    "rarity": "uncommon",
+    "effects": {
+      "repair_drone": 1
+    },
+    "description": "每房部署一台维修站，定时为你补护盾"
+  },
+  "shadow_hound_pact": {
+    "name": "影犬契约",
+    "rarity": "epic",
+    "effects": {
+      "shadow_hound": 1
+    },
+    "description": "召唤影犬：优先扑向残余血量最低的敌人"
+  },
+  "crawler_mine": {
+    "name": "爬行地雷",
+    "rarity": "uncommon",
+    "effects": {
+      "crawling_mine": 1
+    },
+    "description": "每房补一枚爬行地雷：沿地面追最近的敌人，贴脸后先亮 0.35 秒警告再炸"
+  },
+  "bee_hive_jar": {
+    "name": "追火蜂巢",
+    "rarity": "rare",
+    "effects": {
+      "chase_bee": 1
+    },
+    "description": "每房放出追火蜂：环绕你飞行，针弹继承你武器里最多的那个元素"
+  },
+  "collector_drone_rig": {
+    "name": "采集无人机",
+    "rarity": "uncommon",
+    "effects": {
+      "collector_drone": 1
+    },
+    "description": "采集无人机绕着玩家飞，把 96 像素内的金币吸过来（经验球不受影响）"
+  },
+  "overheat_magazine": {
+    "name": "过热弹仓",
+    "rarity": "rare",
+    "effects": {
+      "overheat_mag": 1
+    },
+    "description": "连续命中会加热；满格后下一发变成一发高穿透弹并清空热量（停手会缓慢散热）"
+  },
+  "repair_spider_kit": {
+    "name": "修复蜘蛛的工具包",
+    "rarity": "rare",
+    "effects": {
+      "repair_kit": 1
+    },
+    "description": "每 10 秒修理离你最近的召唤物；没有召唤物时给你 1 点临时护盾（每房最多 4 次）"
+  },
+  "rp_mine_chart": {
+    "name": "迁跃地雷图",
+    "rarity": "rare",
+    "effects": {
+      "dash_mine": 1
+    },
+    "description": "闪避结束的位置会埋下一颗地雷：敌人靠近先亮爆炸范围再炸（每房最多 6 枚）"
+  },
+  "counter_turret_core": {
+    "name": "反相炮台核心",
+    "rarity": "epic",
+    "effects": {
+      "counter_core": 1
+    },
+    "description": "炮台改为拦截进入射程的敌弹；累计拦截 3 枚后打出一发反制光束（每房最多 8 次）"
+  },
+  "wound_battery_pack": {
+    "name": "伤口电池",
+    "rarity": "rare",
+    "effects": {
+      "wound_battery": 1
+    },
+    "description": "受伤会储存能量（最多 2 层）；下次闪避释放一圈击退波，只推开不返还伤害"
+  },
+  "ember_fuse": {
+    "name": "余烬导火线",
+    "rarity": "rare",
+    "effects": {
+      "ember_fuse": 1
+    },
+    "description": "火焰命中留下短导火线：敌人踩上去爆燃，同一目标 1.5 秒内不重复触发"
+  },
+  "frost_net": {
+    "name": "冰棱捕网",
+    "rarity": "rare",
+    "effects": {
+      "frost_net": 1
+    },
+    "description": "冰法术命中在地面铺三角网格：穿越边线减速，第三次穿越冻结普通敌人（同屏最多 2 张）"
+  },
+  "fault_javelin": {
+    "name": "断层标枪",
+    "rarity": "epic",
+    "effects": {
+      "fault_javelin": 1
+    },
+    "description": "近战击退把敌人撞到墙或另一敌人时，沿撞击方向生成一次短程剑气（每 0.8 秒一次）"
+  },
+  "returning_blade": {
+    "name": "返刃轴承",
+    "rarity": "rare",
+    "effects": {
+      "returning_blade": 1
+    },
+    "description": "近战挥砍后额外打出一枚沿弧线返回的刃片，返回途中命中再补一次伤害"
+  },
+  "rail_calibrator": {
+    "name": "轨道校准仪",
+    "rarity": "epic",
+    "effects": {
+      "rail_calibrator": 1
+    },
+    "description": "连续朝同一方向移动 1 秒后，下一发远程子弹获得一次弹跳；停下或转向会重置"
+  },
+  "scavenger_echo": {
+    "name": "拾荒者回声",
+    "rarity": "rare",
+    "effects": {
+      "scavenger_echo": 1
+    },
+    "description": "5 秒内拾取的金币/经验会留下短轨迹；下一发远程子弹命中轨迹终点时产生弱爆发"
+  },
+  "bullet_catcher": {
+    "name": "弹幕捕手",
+    "rarity": "epic",
+    "effects": {
+      "bullet_catcher": 1
+    },
+    "description": "闪避穿过非追踪弹时最多吸收 3 枚；下一次法术释放把它们转成护盾符片"
+  },
+  "migration_beacon": {
+    "name": "迁徙信标",
+    "rarity": "rare",
+    "effects": {
+      "migration_beacon": 1
+    },
+    "description": "进房放置一枚信标，附近敌人会绕向信标（每房最多一个），方便你安排范围伤害"
+  },
+  "wall_nail": {
+    "name": "凿壁钉",
+    "rarity": "rare",
+    "effects": {
+      "wall_nail": 1
+    },
+    "description": "近战命中贴墙敌人时，冲击沿墙体传导，伤到同一面墙旁的其它敌人（不穿屏幕边界）"
+  },
+  "spore_board": {
+    "name": "孢子棋盘",
+    "rarity": "rare",
+    "effects": {
+      "spore_board": 1
+    },
+    "description": "你经过已点燃/结冰/湿润的地面时播下一枚中性孢子（最多 3 枚）；下一发元素命中会改变那片地面"
+  },
+  "tuning_fork": {
+    "name": "元素调音叉",
+    "rarity": "epic",
+    "effects": {
+      "tuning_fork": 1
+    },
+    "description": "每间战斗房开始时按你武器里最多的元素定调：该元素首次反应范围 +40%，之后同类反应冷却 +50%"
+  },
+  "reaction_prism": {
+    "name": "反应棱镜",
+    "rarity": "legendary",
+    "effects": {
+      "reaction_prism": 1
+    },
+    "description": "每房第一次元素反应后，把反应残余转成另一种元素场（只转换一次）"
+  },
+  "chain_etcher": {
+    "name": "链路蚀刻器",
+    "rarity": "epic",
+    "effects": {
+      "chain_etcher": 1
+    },
+    "description": "雷反应后留下可见短线；你的远程弹命中短线会引爆一次小电弧（每条线只能引爆一次）"
+  },
+  "mirror_array": {
+    "name": "小型镜阵",
+    "rarity": "epic",
+    "effects": {
+      "mirror_array": 1
+    },
+    "description": "房间内出现最多 3 面镜：你的子弹撞上后折射；闪避撞镜可让镜面旋转 45 度"
+  },
+  "tide_capacitor": {
+    "name": "潮汐电容",
+    "rarity": "epic",
+    "effects": {
+      "tide_capacitor": 1
+    },
+    "description": "湿润敌人被雷击时储存电荷；累计 3 层后在最近的另一个湿润目标间架一道导线（每次反应最多 3 目标，冷却 2 秒）"
+  },
+  "shadow_swapper": {
+    "name": "影位交换器",
+    "rarity": "epic",
+    "effects": {
+      "shadow_swapper": 1
+    },
+    "description": "每房一次：闪避穿过精英时与其交换位置并留下诱饵（对首领只留下诱饵，不换位）"
+  },
+  "price_coupon": {
+    "name": "代价契券",
+    "rarity": "rare",
+    "effects": {
+      "price_coupon": 1
+    },
+    "description": "所有商店降价 20%；每次购买会在下一房生成一个带预警的精英狙击者"
+  },
+  "expired_archive": {
+    "name": "过期档案",
+    "rarity": "rare",
+    "effects": {
+      "expired_archive": 1
+    },
+    "description": "每三次升级多看到一个选项；若本次不选那项，下一房精英会获得对应抗性"
+  },
+  "core_bond": {
+    "name": "炉心债券",
+    "rarity": "epic",
+    "effects": {
+      "core_bond": 1
+    },
+    "description": "立刻获得一件当前构筑标签的道具；此后商店刷新费用 +30%，并锁定一格为债务回收"
+  },
+  "shield_ward_shell": {
+    "name": "盾卫构件",
+    "rarity": "epic",
+    "effects": {
+      "shield_ward": 1
+    },
+    "description": "两片六角浮盾绕你公转，挡下进入护盾圈的敌弹；挡弹一次有 0.6 秒间隔"
+  },
+  "heal_hive": {
+    "name": "治疗蜂箱",
+    "rarity": "epic",
+    "effects": {
+      "heal_hive": 1
+    },
+    "description": "每房放一个蜂箱：每 4 秒派出一只治疗蜂，停留 0.2 秒后回血（每房最多 6 次）"
+  },
+  "supply_drop": {
+    "name": "空投箱",
+    "rarity": "rare",
+    "effects": {
+      "supply_drop": 1
+    },
+    "description": "每房开场从天上掉一个补给箱，落地开箱给一件普通~罕见道具（触地前有虚线落点）"
+  },
+  "tracked_turret_base": {
+    "name": "移动炮台底盘",
+    "rarity": "epic",
+    "effects": {
+      "tracked_turret": 1
+    },
+    "description": "部署一座履带炮台：跟随你移动，开火前会刹停（当作移动版折叠炮台）"
+  },
+  "stationary_sentry": {
+    "name": "静止哨兵",
+    "rarity": "rare",
+    "effects": {
+      "stationary_sentry": 1
+    },
+    "description": "每房放置一座静止哨兵：不移动、射程更远、射速更慢；同屏最多两台"
+  },
+  "forge_spirit_charm": {
+    "name": "炉边矮灵",
+    "rarity": "epic",
+    "effects": {
+      "forge_spirit": 1
+    },
+    "description": "每房开始给一把武器敲上临时模块：本房该武器伤害 +15%（换房失效）"
+  },
+  "fault_cannon_rig": {
+    "name": "断层炮架",
+    "rarity": "epic",
+    "effects": {
+      "fault_cannon": 1
+    },
+    "description": "部署一门双轨重炮：射速慢但打贯穿光矛，多个炮台共存时由普通炮台标记目标"
+  },
+  "cover_projector": {
+    "name": "掩体投影仪",
+    "rarity": "epic",
+    "effects": {
+      "cover_projector": 1
+    },
+    "description": "每房投影一段 48×12 掩体墙：挡住敌弹与移动，持续 8 秒（先画虚线框再填充）"
+  },
+  "shrapnel_crow": {
+    "name": "破片乌鸦",
+    "rarity": "rare",
+    "effects": {
+      "shrapnel_crow": 1
+    },
+    "description": "每房放出一只机械乌鸦：1.3 秒一发碎片镖，命中喷出两片灰紫羽刃（各 45% 伤害）"
+  },
+  "spore_greenhouse": {
+    "name": "孢子温室",
+    "rarity": "rare",
+    "effects": {
+      "spore_greenhouse": 1
+    },
+    "description": "每房架一座孢子温室：46 像素罩内敌人减速 30%，罩中每 5 秒冒芽放出一颗减速孢（踩上再降一档）"
+  },
+  "mirror_bastion": {
+    "name": "镜面堡垒",
+    "rarity": "epic",
+    "effects": {
+      "mirror_bastion": 1
+    },
+    "description": "每房立两面 28×12 镜墙：敌弹撞上会被原样弹回去打敌人（伤害取原弹的 120%）"
+  },
+  "twin_tower_core": {
+    "name": "双生塔基",
+    "rarity": "rare",
+    "effects": {
+      "twin_tower": 1
+    },
+    "description": "每房架一座双生塔基：两门炮口交替开火，单发 55% 伤害但射速快一倍"
+  },
+  "shield_spore_sac": {
+    "name": "盾菇孢子",
+    "rarity": "rare",
+    "effects": {
+      "shield_spore": 1
+    },
+    "description": "每房长出一颗盾菇：成熟后给可拾取的盾孢，拾取 +6 护盾（每房最多 3 颗）"
+  }
+}

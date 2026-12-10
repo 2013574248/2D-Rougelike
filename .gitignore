@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-dev/
+.venv-clean/
+
+# 打包与产物
+build/
+dist/
+*.spec
+*.zip
+
+# 运行时产物
+saves/
+selftest_report.txt
+selftest_battle.png
+.render_check/
+.tmp_*.json
+
+# 美术资源：仓库里只跟踪 assets.zip（近 4000 个小文件，GitHub 上传吃不消），
+# 首次取资源时由 src/riftcore/paths.py 自动解回 assets/
+/assets/
+!assets.zip
+
+# 路演 / 演示素材：体积大（GIF 十几 MB、PPT 五十 MB），
+# 用 tools/demo_capture.py、tools/make_pitch_short.py 重新生成
+demo/
+.dsh-vision-router/

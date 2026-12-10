@@ -1,0 +1,110 @@
+{
+  "swarm": {
+    "name": "swarm"
+  },
+  "ranged": {
+    "name": "ranged"
+  },
+  "brute": {
+    "name": "brute"
+  },
+  "bomber": {
+    "name": "bomber"
+  },
+  "spawner": {
+    "name": "spawner"
+  },
+  "artillery": {
+    "name": "artillery"
+  },
+  "leaper": {
+    "name": "leaper"
+  },
+  "banner": {
+    "name": "banner"
+  },
+  "leech": {
+    "name": "leech"
+  },
+  "healer": {
+    "name": "healer"
+  },
+  "mirror": {
+    "name": "mirror"
+  },
+  "thief": {
+    "name": "thief"
+  },
+  "summoner": {
+    "name": "summoner"
+  },
+  "shielder": {
+    "name": "shielder"
+  },
+  "tripler": {
+    "name": "tripler"
+  },
+  "charger": {
+    "name": "charger"
+  },
+  "warden": {
+    "name": "warden"
+  },
+  "sparker": {
+    "name": "sparker"
+  },
+  "burrower": {
+    "name": "burrower"
+  },
+  "shade": {
+    "name": "shade"
+  },
+  "bulwark": {
+    "name": "bulwark"
+  },
+  "drone": {
+    "name": "drone"
+  },
+  "pyromancer": {
+    "name": "pyromancer"
+  },
+  "beetle": {
+    "name": "beetle"
+  },
+  "spider": {
+    "name": "spider"
+  },
+  "knight": {
+    "name": "knight"
+  },
+  "weaver": {
+    "name": "weaver"
+  },
+  "lantern": {
+    "name": "lantern"
+  },
+  "snail": {
+    "name": "snail"
+  },
+  "mantis": {
+    "name": "mantis"
+  },
+  "batswarm": {
+    "name": "batswarm"
+  },
+  "nun": {
+    "name": "nun"
+  },
+  "drill": {
+    "name": "drill"
+  },
+  "hedgehog": {
+    "name": "hedgehog"
+  },
+  "parasite": {
+    "name": "parasite"
+  },
+  "sentry": {
+    "name": "sentry"
+  }
+}

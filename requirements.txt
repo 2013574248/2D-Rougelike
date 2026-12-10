@@ -1,0 +1,2 @@
+# Python direct development environment
+pygame==2.6.1
